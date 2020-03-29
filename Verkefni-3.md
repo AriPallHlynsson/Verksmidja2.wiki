@@ -9,3 +9,4 @@
    * v. LCD skjárinn þarf amk: 1 pinna fyrir orku, einn tengdan í jörð, einn pinna til þess að lesa/skrifa og einn fyrir 
    bakljósið. Svo þarf oftast að tengja data pinna(D0-D7). Svo er einn pinni til þess að stjóra contrast level of display og 
    einn til þess að tengja skjáinn við micro controller.
+2. Sjá: https://www.tinkercad.com/things/e1CHL90Uwka-lcd-skjar-sem-synir-nafn-og-dagsetningu
